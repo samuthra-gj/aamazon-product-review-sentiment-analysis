@@ -1,0 +1,121 @@
+review_id,product_category,rating,review_text,sentiment
+REV-0045,Home,1,Arrived damaged and customer support was not helpful. This is my personal experience.,negative
+REV-0048,Home,1,Battery drains quickly and performance is terrible. Not recommended. This is my personal experience.,negative
+REV-0005,Home,5,I love this product. It is reliable and simple to set up. This is my personal experience.,positive
+REV-0056,Electronics,1,Very poor quality and stopped working after two days. Waste of money. I have used it for a few days.,negative
+REV-0027,Accessories,5,Great product for the price. Easy to use and delivery was fast. The product arrived in normal packaging.,positive
+REV-0065,Electronics,1,Arrived damaged and customer support was not helpful. I have used it for a few days.,negative
+REV-0074,Electronics,1,Cheap build quality and difficult to use. I regret buying this. I have used it for a few days.,negative
+REV-0011,Home,5,Excellent quality and works perfectly. Very happy with this purchase. This is my personal experience.,positive
+REV-0041,Electronics,1,Very poor quality and stopped working after two days. Waste of money. I have used it for a few days.,negative
+REV-0108,Electronics,3,Received the item today. The design is simple and standard. I have used it for a few days.,neutral
+REV-0019,Electronics,5,"Good build quality, useful features and excellent value for money. I have used it for a few days.",positive
+REV-0063,Home,1,Battery drains quickly and performance is terrible. Not recommended. This is my personal experience.,negative
+REV-0012,Accessories,5,Great product for the price. Easy to use and delivery was fast. The product arrived in normal packaging.,positive
+REV-0037,Electronics,5,Great product for the price. Easy to use and delivery was fast. I have used it for a few days.,positive
+REV-0090,Electronics,3,Packaging was normal and delivery took the expected time. I have used it for a few days.,neutral
+REV-0092,Accessories,3,Average quality for the price. It performs the main functions. The product arrived in normal packaging.,neutral
+REV-0110,Accessories,3,Packaging was normal and delivery took the expected time. The product arrived in normal packaging.,neutral
+REV-0001,Electronics,5,Excellent quality and works perfectly. Very happy with this purchase. I have used it for a few days.,positive
+REV-0089,Accessories,3,"It works as described, but there is room for improvement. The product arrived in normal packaging.",neutral
+REV-0105,Electronics,3,Packaging was normal and delivery took the expected time. I have used it for a few days.,neutral
+REV-0066,Home,1,Very poor quality and stopped working after two days. Waste of money. This is my personal experience.,negative
+REV-0046,Accessories,1,Very poor quality and stopped working after two days. Waste of money. The product arrived in normal packaging.,negative
+REV-0032,Home,5,Great product for the price. Easy to use and delivery was fast. This is my personal experience.,positive
+REV-0071,Electronics,1,Very poor quality and stopped working after two days. Waste of money. I have used it for a few days.,negative
+REV-0043,Accessories,1,Battery drains quickly and performance is terrible. Not recommended. The product arrived in normal packaging.,negative
+REV-0013,Electronics,5,Battery life is impressive and performance is smooth. Highly recommended. I have used it for a few days.,positive
+REV-0016,Electronics,5,Excellent quality and works perfectly. Very happy with this purchase. I have used it for a few days.,positive
+REV-0115,Home,3,Packaging was normal and delivery took the expected time. This is my personal experience.,neutral
+REV-0077,Electronics,1,Disappointed with this purchase. The product does not work properly. I have used it for a few days.,negative
+REV-0098,Accessories,3,Received the item today. The design is simple and standard. The product arrived in normal packaging.,neutral
+REV-0025,Electronics,5,I love this product. It is reliable and simple to set up. I have used it for a few days.,positive
+REV-0079,Accessories,1,Cheap build quality and difficult to use. I regret buying this. The product arrived in normal packaging.,negative
+REV-0023,Home,5,Battery life is impressive and performance is smooth. Highly recommended. This is my personal experience.,positive
+REV-0097,Home,3,Average quality for the price. It performs the main functions. This is my personal experience.,neutral
+REV-0057,Home,1,Disappointed with this purchase. The product does not work properly. This is my personal experience.,negative
+REV-0111,Electronics,3,The product is okay and has basic features. Nothing unusual. I have used it for a few days.,neutral
+REV-0031,Electronics,5,Excellent quality and works perfectly. Very happy with this purchase. I have used it for a few days.,positive
+REV-0054,Home,1,Cheap build quality and difficult to use. I regret buying this. This is my personal experience.,negative
+REV-0119,Accessories,3,"It works as described, but there is room for improvement. The product arrived in normal packaging.",neutral
+REV-0010,Electronics,5,I love this product. It is reliable and simple to set up. I have used it for a few days.,positive
+REV-0034,Electronics,5,"Good build quality, useful features and excellent value for money. I have used it for a few days.",positive
+REV-0026,Home,5,Excellent quality and works perfectly. Very happy with this purchase. This is my personal experience.,positive
+REV-0070,Accessories,1,Arrived damaged and customer support was not helpful. The product arrived in normal packaging.,negative
+REV-0029,Home,5,"Good build quality, useful features and excellent value for money. This is my personal experience.",positive
+REV-0099,Electronics,3,"It works as described, but there is room for improvement. I have used it for a few days.",neutral
+REV-0086,Accessories,3,The product is okay and has basic features. Nothing unusual. The product arrived in normal packaging.,neutral
+REV-0006,Accessories,5,Excellent quality and works perfectly. Very happy with this purchase. The product arrived in normal packaging.,positive
+REV-0091,Home,3,The product is okay and has basic features. Nothing unusual. This is my personal experience.,neutral
+REV-0069,Home,1,Cheap build quality and difficult to use. I regret buying this. This is my personal experience.,negative
+REV-0040,Electronics,5,I love this product. It is reliable and simple to set up. I have used it for a few days.,positive
+REV-0050,Electronics,1,Arrived damaged and customer support was not helpful. I have used it for a few days.,negative
+REV-0036,Accessories,5,Excellent quality and works perfectly. Very happy with this purchase. The product arrived in normal packaging.,positive
+REV-0017,Home,5,Great product for the price. Easy to use and delivery was fast. This is my personal experience.,positive
+REV-0067,Accessories,1,Disappointed with this purchase. The product does not work properly. The product arrived in normal packaging.,negative
+REV-0035,Home,5,I love this product. It is reliable and simple to set up. This is my personal experience.,positive
+REV-0114,Electronics,3,"It works as described, but there is room for improvement. I have used it for a few days.",neutral
+REV-0008,Home,5,Battery life is impressive and performance is smooth. Highly recommended. This is my personal experience.,positive
+REV-0044,Electronics,1,Cheap build quality and difficult to use. I regret buying this. I have used it for a few days.,negative
+REV-0073,Accessories,1,Battery drains quickly and performance is terrible. Not recommended. The product arrived in normal packaging.,negative
+REV-0068,Electronics,1,Battery drains quickly and performance is terrible. Not recommended. I have used it for a few days.,negative
+REV-0084,Electronics,3,"It works as described, but there is room for improvement. I have used it for a few days.",neutral
+REV-0028,Electronics,5,Battery life is impressive and performance is smooth. Highly recommended. I have used it for a few days.,positive
+REV-0020,Home,5,I love this product. It is reliable and simple to set up. This is my personal experience.,positive
+REV-0096,Electronics,3,The product is okay and has basic features. Nothing unusual. I have used it for a few days.,neutral
+REV-0101,Accessories,3,The product is okay and has basic features. Nothing unusual. The product arrived in normal packaging.,neutral
+REV-0009,Accessories,5,"Good build quality, useful features and excellent value for money. The product arrived in normal packaging.",positive
+REV-0014,Home,5,"Good build quality, useful features and excellent value for money. This is my personal experience.",positive
+REV-0085,Home,3,Packaging was normal and delivery took the expected time. This is my personal experience.,neutral
+REV-0004,Electronics,5,"Good build quality, useful features and excellent value for money. I have used it for a few days.",positive
+REV-0018,Accessories,5,Battery life is impressive and performance is smooth. Highly recommended. The product arrived in normal packaging.,positive
+REV-0039,Accessories,5,"Good build quality, useful features and excellent value for money. The product arrived in normal packaging.",positive
+REV-0118,Home,3,Received the item today. The design is simple and standard. This is my personal experience.,neutral
+REV-0007,Electronics,5,Great product for the price. Easy to use and delivery was fast. I have used it for a few days.,positive
+REV-0078,Home,1,Battery drains quickly and performance is terrible. Not recommended. This is my personal experience.,negative
+REV-0112,Home,3,Average quality for the price. It performs the main functions. This is my personal experience.,neutral
+REV-0095,Accessories,3,Packaging was normal and delivery took the expected time. The product arrived in normal packaging.,neutral
+REV-0055,Accessories,1,Arrived damaged and customer support was not helpful. The product arrived in normal packaging.,negative
+REV-0051,Home,1,Very poor quality and stopped working after two days. Waste of money. This is my personal experience.,negative
+REV-0081,Electronics,3,The product is okay and has basic features. Nothing unusual. I have used it for a few days.,neutral
+REV-0047,Electronics,1,Disappointed with this purchase. The product does not work properly. I have used it for a few days.,negative
+REV-0082,Home,3,Average quality for the price. It performs the main functions. This is my personal experience.,neutral
+REV-0062,Electronics,1,Disappointed with this purchase. The product does not work properly. I have used it for a few days.,negative
+REV-0117,Electronics,3,Average quality for the price. It performs the main functions. I have used it for a few days.,neutral
+REV-0080,Electronics,1,Arrived damaged and customer support was not helpful. I have used it for a few days.,negative
+REV-0094,Home,3,"It works as described, but there is room for improvement. This is my personal experience.",neutral
+REV-0042,Home,1,Disappointed with this purchase. The product does not work properly. This is my personal experience.,negative
+REV-0059,Electronics,1,Cheap build quality and difficult to use. I regret buying this. I have used it for a few days.,negative
+REV-0049,Accessories,1,Cheap build quality and difficult to use. I regret buying this. The product arrived in normal packaging.,negative
+REV-0102,Electronics,3,Average quality for the price. It performs the main functions. I have used it for a few days.,neutral
+REV-0058,Accessories,1,Battery drains quickly and performance is terrible. Not recommended. The product arrived in normal packaging.,negative
+REV-0076,Accessories,1,Very poor quality and stopped working after two days. Waste of money. The product arrived in normal packaging.,negative
+REV-0033,Accessories,5,Battery life is impressive and performance is smooth. Highly recommended. The product arrived in normal packaging.,positive
+REV-0113,Accessories,3,Received the item today. The design is simple and standard. The product arrived in normal packaging.,neutral
+REV-0060,Home,1,Arrived damaged and customer support was not helpful. This is my personal experience.,negative
+REV-0064,Accessories,1,Cheap build quality and difficult to use. I regret buying this. The product arrived in normal packaging.,negative
+REV-0106,Home,3,The product is okay and has basic features. Nothing unusual. This is my personal experience.,neutral
+REV-0038,Home,5,Battery life is impressive and performance is smooth. Highly recommended. This is my personal experience.,positive
+REV-0030,Accessories,5,I love this product. It is reliable and simple to set up. The product arrived in normal packaging.,positive
+REV-0116,Accessories,3,The product is okay and has basic features. Nothing unusual. The product arrived in normal packaging.,neutral
+REV-0002,Home,5,Great product for the price. Easy to use and delivery was fast. This is my personal experience.,positive
+REV-0053,Electronics,1,Battery drains quickly and performance is terrible. Not recommended. I have used it for a few days.,negative
+REV-0022,Electronics,5,Great product for the price. Easy to use and delivery was fast. I have used it for a few days.,positive
+REV-0003,Accessories,5,Battery life is impressive and performance is smooth. Highly recommended. The product arrived in normal packaging.,positive
+REV-0024,Accessories,5,"Good build quality, useful features and excellent value for money. The product arrived in normal packaging.",positive
+REV-0104,Accessories,3,"It works as described, but there is room for improvement. The product arrived in normal packaging.",neutral
+REV-0100,Home,3,Packaging was normal and delivery took the expected time. This is my personal experience.,neutral
+REV-0088,Home,3,Received the item today. The design is simple and standard. This is my personal experience.,neutral
+REV-0109,Home,3,"It works as described, but there is room for improvement. This is my personal experience.",neutral
+REV-0075,Home,1,Arrived damaged and customer support was not helpful. This is my personal experience.,negative
+REV-0087,Electronics,3,Average quality for the price. It performs the main functions. I have used it for a few days.,neutral
+REV-0083,Accessories,3,Received the item today. The design is simple and standard. The product arrived in normal packaging.,neutral
+REV-0120,Electronics,3,Packaging was normal and delivery took the expected time. I have used it for a few days.,neutral
+REV-0021,Accessories,5,Excellent quality and works perfectly. Very happy with this purchase. The product arrived in normal packaging.,positive
+REV-0061,Accessories,1,Very poor quality and stopped working after two days. Waste of money. The product arrived in normal packaging.,negative
+REV-0072,Home,1,Disappointed with this purchase. The product does not work properly. This is my personal experience.,negative
+REV-0107,Accessories,3,Average quality for the price. It performs the main functions. The product arrived in normal packaging.,neutral
+REV-0015,Accessories,5,I love this product. It is reliable and simple to set up. The product arrived in normal packaging.,positive
+REV-0093,Electronics,3,Received the item today. The design is simple and standard. I have used it for a few days.,neutral
+REV-0052,Accessories,1,Disappointed with this purchase. The product does not work properly. The product arrived in normal packaging.,negative
+REV-0103,Home,3,Received the item today. The design is simple and standard. This is my personal experience.,neutral
